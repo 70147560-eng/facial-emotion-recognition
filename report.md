@@ -34,8 +34,8 @@ Both models are evaluated on the official test set of 7,178 images.
 
 | Model | Test accuracy | Macro F1 |
 |---|---|---|
-| Baseline CNN | 0.57 | [fill in from report] |
-| ResNet18 | 0.65 | [fill in from report] |
+| Baseline CNN | 0.57 | 0.52 |
+| ResNet18 | 0.65 | 0.62 |
 
 Per-class F1 scores for ResNet18: happy 0.85, surprise 0.77, neutral 0.63, disgust 0.57, angry 0.54, sad 0.50, fear 0.48.
 
