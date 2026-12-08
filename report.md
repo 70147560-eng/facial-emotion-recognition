@@ -1,6 +1,6 @@
 # Facial Emotion Recognition on FER2013
  
-**Team:** Areesha, Alishba, Rehan, Ershad
+**Team:** Areesha, Alishba, Rehan Ershad
 **Course:** AI
 **Date:** 8 December 2026
  
