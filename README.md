@@ -43,9 +43,9 @@ It prints the predicted emotion and the probability for each class.
 ## Team
 | Member | Role | GitHub |
 |---|---|---|
-| Areesha | Model developer (CNN and ResNet18 training) | @your-username |
-| Alishba | Data and evaluation (split, metrics, confusion matrices) | @your-username |
-| Rehan Ershad | Documentation, demo and presentation (report, README, demo.py, slides) | @your-username |
+| Areesha | Model developer (CNN and ResNet18 training) | @70147560-eng |
+| Alishba | Data and evaluation (split, metrics, confusion matrices) | @70147514-alishba |
+| Rehan Ershad | Documentation, demo and presentation (report, README, demo.py, slides) | @70150504-rehan |
 
 Every member must have commits in this repository.
 
